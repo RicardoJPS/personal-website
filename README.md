@@ -1,103 +1,70 @@
-# Ricardo Perez - Personal Website
+# Ricardo Pérez - Portfolio Personal
 
-A modern, responsive personal website showcasing Ricardo Perez's professional profile as a Digital Project Manager.
+Un sitio web personal moderno y responsivo que muestra mi perfil profesional como Digital Project Manager.
 
-## Features
+## Características
 
-- **Modern Design**: Clean, professional layout with gradient backgrounds and smooth animations
-- **Responsive**: Fully responsive design that works on all devices
-- **Interactive**: Smooth scrolling, hover effects, and dynamic animations
-- **Professional Sections**:
-  - Hero section with personal branding
-  - About section with personal information and stats
-  - Skills showcase with categorized competencies
-  - Experience timeline with professional history
-  - Projects portfolio with live links
-  - Contact form with email integration
+- **Diseño Responsivo**: Optimizado para todos los dispositivos con animaciones modernas
+- **Secciones Interactivas**: Portfolio dinámico mostrando trabajos profesionales
+- **Secciones Profesionales**:
+  - Sobre mí con línea temporal de carrera
+  - Habilidades con indicadores de progreso
+  - Línea temporal de experiencia laboral
+  - Portfolio de proyectos
+  - Formulario de contacto
 
-## Technologies Used
+## Tecnologías Utilizadas
 
-- **HTML5**: Semantic markup structure
-- **CSS3**: Modern styling with Flexbox, Grid, and animations
-- **JavaScript ES6**: Interactive functionality and animations
-- **Font Awesome**: Professional icons
-- **Google Fonts**: Inter font family for modern typography
+- **HTML5**: Estructura de marcado semántico
+- **CSS3**: Estilos modernos con flexbox, grid y animaciones
+- **JavaScript ES6**: Funcionalidad interactiva y animaciones
+- **Font Awesome**: Iconografía profesional
 
-## Getting Started
+## Comenzar
 
-### Prerequisites
-- A modern web browser
-- Optional: Local web server for development
+### Prerrequisitos
+- Un navegador web moderno
+- Opcional: Servidor web local para desarrollo
 
-### Installation
+### Instalación
 
-1. Clone or download the project files
-2. Open `index.html` in your web browser
-3. For development, use a local server:
-   ```bash
-   # Using Python
-   python -m http.server 8000
-   
-   # Using Node.js
-   npx serve .
-   
-   # Using PHP
-   php -S localhost:8000
-   ```
+1. Clona este repositorio
+git clone https://github.com/RicardoJPS/personal-website.git
 
-## File Structure
+text
 
-```
-personal-website/
-├── index.html          # Main HTML file
-├── styles.css          # CSS styles and animations
-├── script.js           # JavaScript functionality
-└── README.md           # This file
-```
+2. Abre `index.html` en tu navegador
+O usa un servidor de desarrollo
+npm serve
 
-## Customization
+text
 
-### Colors
-The website uses a blue-purple gradient theme. Main colors:
-- Primary: `#2563eb` (Blue)
-- Secondary: `#764ba2` (Purple)
-- Background: `#f8fafc` (Light gray)
+## Personalización
 
-### Content
-Update the following sections in `index.html`:
-- Personal information in the hero section
-- About section details
-- Skills and competencies
-- Work experience timeline
-- Project portfolio
-- Contact information
+El sitio web usa un tema de gradiente azul-morado. Los colores pueden personalizarse en el archivo `styles.css`:
 
-### Contact Form
-The contact form opens the user's default email client with pre-filled information. To integrate with a backend service:
-1. Replace the `mailto:` functionality in `script.js`
-2. Add your preferred form handling service (EmailJS, Formspree, etc.)
+- Primario: `#0088cc` (Azul)
+- Secundario: `#8800ff` (Morado)  
+- Fondo: `#0a0a0a` (Gris claro)
 
-## Browser Support
+## Características de Rendimiento
 
-- Chrome (latest)
-- Firefox (latest)
-- Safari (latest)
-- Edge (latest)
+- Imágenes e iconos optimizados
+- Carga diferida para mejor rendimiento
+- CSS moderno con transiciones suaves
+- Enfoque mobile-first
 
-## Performance Features
+## Compatibilidad de Navegadores
 
-- Optimized images and icons
-- Smooth animations with CSS transitions
-- Lazy loading for better performance
-- Mobile-first responsive design
+- Chrome (última versión)
+- Firefox (última versión)
+- Safari (última versión)
+- Edge (última versión)
 
-## Contact
+## Licencia
 
-Ricardo Perez
-- Email: ricardojps@outlook.es
-- Phone: +34 641 75 44 36
-- Location: Benidorm, España
+Este proyecto es un sitio web de portfolio personal para Ricardo Pérez. Todos los derechos reservados.
 
-## License
+---
 
-This project is personal portfolio website for Ricardo Perez. All rights reserved.
+**Nota**: Este es un proyecto de portfolio personal que muestra habilidades de desarrollo web y experiencia profesional.
